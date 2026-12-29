@@ -22,8 +22,8 @@ Villagers keep their normal sleeping behaviour. Water mobs can't use beds, becau
 ## Install
 
 1. Install [Fabric Loader](https://fabricmc.net/use/) and [Fabric API](https://modrinth.com/mod/fabric-api).
-2. Open the latest run under **Actions** and download the jar for your version from **Artifacts** (you need to be signed in to GitHub).
-3. Unzip it and put the jar in your `mods` folder.
+2. Download the jar for your version from the [latest release](https://github.com/mathewofficial/petsplus/releases/latest).
+3. Put the jar in your `mods` folder.
 
 ## How to use
 
