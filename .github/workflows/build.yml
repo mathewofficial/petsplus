@@ -1,0 +1,25 @@
+name: Build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        mc: ['1.20.1', '1.20.4']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10'
+      - run: unzip -q fabric-${{ matrix.mc }}.zip
+      - run: gradle build --no-daemon --stacktrace
+        working-directory: fabric-${{ matrix.mc }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fabric-${{ matrix.mc }}-jar
+          path: fabric-${{ matrix.mc }}/build/libs/*.jar
