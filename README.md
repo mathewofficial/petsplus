@@ -28,13 +28,3 @@ Villagers keep their normal sleeping behaviour. Water mobs can't use beds, becau
 ## How to use
 
 Place a bed near an animal (within 8 blocks) and wait. Naps start at random.
-
-## Building
-
-The source for each version is in `fabric-1.20.1.zip` and `fabric-1.20.4.zip`. GitHub Actions unzips and builds them on every push. To build locally, use Java 17 or newer and Gradle 8.10:
-
-```
-unzip fabric-1.20.1.zip
-cd fabric-1.20.1
-gradle build
-```
